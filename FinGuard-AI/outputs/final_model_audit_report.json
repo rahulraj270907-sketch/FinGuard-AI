@@ -1,0 +1,41 @@
+{
+    "metrics": {
+        "accuracy": 0.9851760293956898,
+        "precision": 0.44142183532825535,
+        "recall": 0.8451388888888889,
+        "f1_score": 0.5799380509888016,
+        "roc_auc": 0.9929402256097735,
+        "pr_auc": 0.810149526577236,
+        "threshold": 0.06903786957263947,
+        "test_samples": 118929
+    },
+    "confusion_matrix": [
+        [
+            115949,
+            1540
+        ],
+        [
+            223,
+            1217
+        ]
+    ],
+    "true_negatives": 115949,
+    "false_positives": 1540,
+    "false_negatives": 223,
+    "true_positives": 1217,
+    "features": [
+        "step",
+        "age",
+        "gender",
+        "category",
+        "amount",
+        "amount_log",
+        "hour_of_day",
+        "day_index",
+        "hour_sin",
+        "hour_cos"
+    ],
+    "suspicious_features": [],
+    "duplicate_rows": 0,
+    "train_test_duplicate_overlap": 3295
+}

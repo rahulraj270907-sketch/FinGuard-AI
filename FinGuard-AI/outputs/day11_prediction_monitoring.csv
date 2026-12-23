@@ -1,0 +1,3 @@
+dataset,average_fraud_probability,predicted_fraud_count,predicted_fraud_rate
+Reference,0.012665905,7664,0.01841201201201201
+Current,0.010803601,2472,0.013857045960323555

@@ -1,0 +1,11 @@
+{
+    "accuracy": 0.9851760293956898,
+    "precision": 0.44142183532825535,
+    "recall": 0.8451388888888889,
+    "f1_score": 0.5799380509888016,
+    "roc_auc": 0.9929402256097735,
+    "pr_auc": 0.810149526577236,
+    "selected_model": "Baseline_XGBoost",
+    "decision_threshold": 0.06903786957263947,
+    "test_samples": 118929
+}

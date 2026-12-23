@@ -1,0 +1,12 @@
+{
+    "project": "FinGuard AI",
+    "monitoring_tool": "Evidently AI",
+    "reference_rows": 416250,
+    "current_rows": 178393,
+    "features_monitored": 12,
+    "decision_threshold": 0.12000000000000001,
+    "reference_missing_values": 0,
+    "current_missing_values": 0,
+    "reference_predicted_fraud_rate": 0.01841201201201201,
+    "current_predicted_fraud_rate": 0.013857045960323555
+}

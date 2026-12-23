@@ -1,0 +1,39 @@
+{
+    "transaction_index": 88,
+    "fraud_probability": 0.01723,
+    "decision_threshold": 0.12000000000000001,
+    "predicted_class": "GENUINE",
+    "actual_class": 1,
+    "top_reasons": [
+        {
+            "feature": "categorical__category_'es_transportation'",
+            "feature_value": 0.0,
+            "shap_impact": 1.36976,
+            "direction": "increased"
+        },
+        {
+            "feature": "numerical__amount",
+            "feature_value": 44.26,
+            "shap_impact": -0.86805,
+            "direction": "decreased"
+        },
+        {
+            "feature": "categorical__category_'es_health'",
+            "feature_value": 1.0,
+            "shap_impact": 0.44408,
+            "direction": "increased"
+        },
+        {
+            "feature": "categorical__gender_'F'",
+            "feature_value": 0.0,
+            "shap_impact": -0.21048,
+            "direction": "decreased"
+        },
+        {
+            "feature": "categorical__category_'es_food'",
+            "feature_value": 0.0,
+            "shap_impact": 0.16998,
+            "direction": "increased"
+        }
+    ]
+}

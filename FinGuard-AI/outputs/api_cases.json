@@ -1,0 +1,197 @@
+{
+    "8b62e0f9": {
+        "case_id": "8b62e0f9",
+        "transaction_id": 10,
+        "created_at": "2026-12-16T12:19:09.157590",
+        "prediction": {
+            "transaction_id": 10,
+            "fraud_probability": 0.0,
+            "fraud_probability_percent": 0.0,
+            "decision_threshold": 0.12000000000000001,
+            "prediction": "GENUINE"
+        },
+        "explanation": [
+            {
+                "feature": "categorical__category_'es_transportation'",
+                "shap_value": -6.436963,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "numerical__amount",
+                "shap_value": -1.140962,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "numerical__amount_log",
+                "shap_value": -0.370229,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_sportsandtoys'",
+                "shap_value": -0.099863,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__age_'4'",
+                "shap_value": 0.099428,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "numerical__step",
+                "shap_value": -0.073179,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__gender_'F'",
+                "shap_value": 0.073051,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "numerical__hour_of_day",
+                "shap_value": 0.065908,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_wellnessandbeauty'",
+                "shap_value": -0.055947,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_health'",
+                "shap_value": -0.050176,
+                "direction": "away_from_fraud"
+            }
+        ],
+        "analyst_notes": []
+    },
+    "40bb4fe0": {
+        "case_id": "40bb4fe0",
+        "transaction_id": 10,
+        "created_at": "2026-12-16T12:19:09.426191",
+        "prediction": {
+            "transaction_id": 10,
+            "fraud_probability": 0.0,
+            "fraud_probability_percent": 0.0,
+            "decision_threshold": 0.12000000000000001,
+            "prediction": "GENUINE"
+        },
+        "explanation": [
+            {
+                "feature": "categorical__category_'es_transportation'",
+                "shap_value": -6.436963,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "numerical__amount",
+                "shap_value": -1.140962,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "numerical__amount_log",
+                "shap_value": -0.370229,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_sportsandtoys'",
+                "shap_value": -0.099863,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__age_'4'",
+                "shap_value": 0.099428,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "numerical__step",
+                "shap_value": -0.073179,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__gender_'F'",
+                "shap_value": 0.073051,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "numerical__hour_of_day",
+                "shap_value": 0.065908,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_wellnessandbeauty'",
+                "shap_value": -0.055947,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_health'",
+                "shap_value": -0.050176,
+                "direction": "away_from_fraud"
+            }
+        ],
+        "analyst_notes": []
+    },
+    "de6c0844": {
+        "case_id": "de6c0844",
+        "transaction_id": 10,
+        "created_at": "2026-12-16T12:19:10.468768",
+        "prediction": {
+            "transaction_id": 10,
+            "fraud_probability": 0.0,
+            "fraud_probability_percent": 0.0,
+            "decision_threshold": 0.12000000000000001,
+            "prediction": "GENUINE"
+        },
+        "explanation": [
+            {
+                "feature": "categorical__category_'es_transportation'",
+                "shap_value": -6.436963,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "numerical__amount",
+                "shap_value": -1.140962,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "numerical__amount_log",
+                "shap_value": -0.370229,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_sportsandtoys'",
+                "shap_value": -0.099863,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__age_'4'",
+                "shap_value": 0.099428,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "numerical__step",
+                "shap_value": -0.073179,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__gender_'F'",
+                "shap_value": 0.073051,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "numerical__hour_of_day",
+                "shap_value": 0.065908,
+                "direction": "towards_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_wellnessandbeauty'",
+                "shap_value": -0.055947,
+                "direction": "away_from_fraud"
+            },
+            {
+                "feature": "categorical__category_'es_health'",
+                "shap_value": -0.050176,
+                "direction": "away_from_fraud"
+            }
+        ],
+        "analyst_notes": []
+    }
+}

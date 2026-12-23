@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Dataset files
+FinGuard-AI/data/raw/*.csv
+FinGuard-AI/data/processed/*.csv
+
+# Temporary outputs
+.DS_Store
+Thumbs.db
